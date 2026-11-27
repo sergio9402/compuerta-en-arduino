@@ -1,5 +1,5 @@
 class Settings:
-    PUERTO_SERIAL: str = "COM16"
+    PUERTO_SERIAL: str = "COM13"
     BAUDIOS: int = 9600
     TIMEOUT_SERIAL: float = 2.0
     ANGULO_ABIERTO: int = 90
